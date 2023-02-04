@@ -11,8 +11,8 @@
     "yarn": "*"
   },
   "scripts": {
-    "start": "cross-env NODE_ENV=production pm2 start ./src/index.js -i max",
-    "dev": "nodemon ./src/index.js",
+    "start": "node init && cross-env NODE_ENV=production pm2 start ./src/index.js -i max",
+    "dev": "node init && nodemon ./src/index.js",
     "pm2": "pm2 start ./src/index.js --name=Qetc",
     "pm2-restart": "pm2 restart Qetc",
     "pm2-stop": "pm2 stop Qetc",
